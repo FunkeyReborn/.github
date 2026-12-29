@@ -11,6 +11,10 @@ Bringing **U.B. Funkeys** back to life: a Ruffle launcher (no Flash Player neede
                                  SDK     FunkeyAndroid (the same on a phone)
 ```
 
+## Download
+
+Get the zip for your system from [Releases](https://funkeyreborn.github.io/Distribution/), start `FunkeyReborn.exe` (Windows), `./Play_FunkeyReborn` (Linux) or `FunkeyReborn.app` (macOS). 
+
 ## Repositories
 
 | | Repository | What it is |
